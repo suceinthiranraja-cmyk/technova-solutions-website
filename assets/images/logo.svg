@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none" role="img" aria-label="TechNova Solutions Logo">
+  <rect width="40" height="40" rx="10" fill="#0B1535"/>
+  <path d="M11 13.5H29M20 13.5V28" stroke="#FFFFFF" stroke-width="2.75" stroke-linecap="round"/>
+  <path d="M14 21.5L20 28L26 21.5" stroke="#2563EB" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="13.5" r="2.25" fill="#60A5FA"/>
+</svg>

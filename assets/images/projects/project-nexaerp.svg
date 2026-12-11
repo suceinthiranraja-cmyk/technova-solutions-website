@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B1535"/>
+  <rect x="44" y="40" width="552" height="320" rx="16" fill="#111F4D" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+
+  <!-- Node Graph / ERP Modules -->
+  <rect x="76" y="76" width="148" height="84" rx="12" fill="#FFFFFF"/>
+  <rect x="94" y="96" width="56" height="10" rx="5" fill="#2563EB"/>
+  <rect x="94" y="116" width="110" height="12" rx="6" fill="#0B1535"/>
+  <rect x="94" y="136" width="82" height="8" rx="4" fill="#94A3B8"/>
+
+  <rect x="416" y="76" width="148" height="84" rx="12" fill="#FFFFFF"/>
+  <rect x="434" y="96" width="64" height="10" rx="5" fill="#10B981"/>
+  <rect x="434" y="116" width="106" height="12" rx="6" fill="#0B1535"/>
+  <rect x="434" y="136" width="78" height="8" rx="4" fill="#94A3B8"/>
+
+  <rect x="246" y="160" width="148" height="86" rx="14" fill="#2563EB" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="266" y="182" width="108" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="266" y="204" width="84" height="9" rx="4.5" fill="#BFDBFE"/>
+  <rect x="266" y="220" width="64" height="9" rx="4.5" fill="#BFDBFE"/>
+
+  <rect x="76" y="244" width="148" height="84" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+  <rect x="94" y="264" width="90" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="94" y="284" width="110" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="94" y="300" width="76" height="8" rx="4" fill="#60A5FA"/>
+
+  <rect x="416" y="244" width="148" height="84" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+  <rect x="434" y="264" width="96" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="434" y="284" width="106" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="434" y="300" width="72" height="8" rx="4" fill="#34D399"/>
+
+  <path d="M224 118 H274 V160" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <path d="M416 118 H366 V160" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <path d="M224 286 H274 V246" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <path d="M416 286 H366 V246" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="5 5"/>
+</svg>

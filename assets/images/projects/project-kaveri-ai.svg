@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F4F7FC"/>
+  <rect x="92" y="40" width="456" height="320" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="92" y="40" width="456" height="60" rx="18" fill="#0B1535"/>
+  <rect x="92" y="80" width="456" height="20" fill="#0B1535"/>
+  <circle cx="128" cy="70" r="14" fill="#2563EB"/>
+  <path d="M122 70H134M128 64V76" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="154" y="61" width="132" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="154" y="76" width="84" height="6" rx="3" fill="#93C5FD"/>
+
+  <!-- Chat messages -->
+  <rect x="122" y="124" width="244" height="48" rx="12" fill="#F1F5F9"/>
+  <rect x="140" y="139" width="196" height="8" rx="4" fill="#0B1535"/>
+  <rect x="140" y="153" width="142" height="7" rx="3.5" fill="#64748B"/>
+
+  <rect x="262" y="188" width="256" height="44" rx="12" fill="#2563EB"/>
+  <rect x="280" y="202" width="204" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="280" y="216" width="136" height="7" rx="3.5" fill="#BFDBFE"/>
+
+  <rect x="122" y="248" width="286" height="58" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <rect x="140" y="264" width="234" height="8" rx="4" fill="#0B1535"/>
+  <rect x="140" y="279" width="186" height="7" rx="3.5" fill="#475569"/>
+  <rect x="140" y="292" width="108" height="7" rx="3.5" fill="#2563EB"/>
+
+  <!-- Input bar -->
+  <rect x="122" y="320" width="396" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <circle cx="502" cy="333" r="9" fill="#2563EB"/>
+</svg>

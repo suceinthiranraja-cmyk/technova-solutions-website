@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#E8EEF9"/>
+  <rect x="44" y="36" width="552" height="328" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Map Canvas -->
+  <rect x="64" y="56" width="336" height="288" rx="12" fill="#F4F7FC" stroke="#E2E8F0"/>
+  <path d="M90 290 C150 260, 175 180, 238 175 C295 170, 310 110, 370 96" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 290 C150 260, 175 180, 238 175" stroke="#0B1535" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="290" r="10" fill="#0B1535" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="238" cy="175" r="10" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="370" cy="96" r="10" fill="#10B981" stroke="#FFFFFF" stroke-width="3"/>
+
+  <!-- Right Panel Cards -->
+  <rect x="418" y="56" width="158" height="84" rx="12" fill="#0B1535"/>
+  <rect x="434" y="74" width="76" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="434" y="92" width="112" height="16" rx="5" fill="#FFFFFF"/>
+  <rect x="434" y="116" width="60" height="8" rx="4" fill="#34D399"/>
+
+  <rect x="418" y="156" width="158" height="86" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="434" y="174" width="96" height="9" rx="4.5" fill="#0B1535"/>
+  <rect x="434" y="192" width="116" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="434" y="212" width="126" height="12" rx="6" fill="#2563EB" opacity="0.18"/>
+  <rect x="434" y="212" width="88" height="12" rx="6" fill="#2563EB"/>
+
+  <rect x="418" y="258" width="158" height="86" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="434" y="276" width="84" height="9" rx="4.5" fill="#0B1535"/>
+  <rect x="434" y="294" width="112" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="434" y="314" width="126" height="12" rx="6" fill="#10B981" opacity="0.2"/>
+  <rect x="434" y="314" width="108" height="12" rx="6" fill="#10B981"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F4F7FC"/>
+  <rect x="48" y="40" width="544" height="320" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <!-- Top Header -->
+  <rect x="72" y="64" width="220" height="16" rx="8" fill="#0B1535"/>
+  <rect x="72" y="90" width="146" height="9" rx="4.5" fill="#64748B"/>
+  <rect x="466" y="64" width="102" height="34" rx="8" fill="#2563EB"/>
+
+  <!-- Video Player Frame -->
+  <rect x="72" y="122" width="318" height="210" rx="14" fill="#0B1535"/>
+  <circle cx="231" cy="227" r="28" fill="#2563EB"/>
+  <path d="M224 215L244 227L224 239V215Z" fill="#FFFFFF"/>
+  <rect x="92" y="304" width="278" height="8" rx="4" fill="rgba(255,255,255,0.22)"/>
+  <rect x="92" y="304" width="176" height="8" rx="4" fill="#60A5FA"/>
+
+  <!-- Module List -->
+  <rect x="410" y="122" width="158" height="60" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <rect x="426" y="140" width="96" height="9" rx="4.5" fill="#0B1535"/>
+  <rect x="426" y="157" width="68" height="7" rx="3.5" fill="#2563EB"/>
+
+  <rect x="410" y="196" width="158" height="60" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="426" y="214" width="104" height="9" rx="4.5" fill="#0B1535"/>
+  <rect x="426" y="231" width="76" height="7" rx="3.5" fill="#94A3B8"/>
+
+  <rect x="410" y="270" width="158" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="426" y="288" width="90" height="9" rx="4.5" fill="#0B1535"/>
+  <rect x="426" y="305" width="72" height="7" rx="3.5" fill="#94A3B8"/>
+</svg>
